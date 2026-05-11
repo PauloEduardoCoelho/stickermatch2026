@@ -1,0 +1,18 @@
+{
+  "name": "StickerMatch Copa",
+  "short_name": "StickerMatch",
+  "description": "Gerenciador de álbum da Copa 2026 com OCR e sugestões de troca.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#161018",
+  "theme_color": "#f59e0b",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
